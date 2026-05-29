@@ -28,6 +28,8 @@ ActGraph is a modular perception framework that transforms raw human demonstrati
 
 ## Website
 
+Project page: [https://actgraph.github.io/](https://actgraph.github.io/)
+
 The project page is built using the [Nerfies website template](https://github.com/nerfies/nerfies.github.io).
 
 ## License
